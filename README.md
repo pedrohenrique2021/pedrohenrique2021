@@ -1,16 +1,24 @@
-## Hi there 👋
+# Pedro Henrique Norbim
 
-<!--
-**pedrohenrique2021/pedrohenrique2021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer with 5+ years building AI-powered interfaces for 
+research and innovation projects in education, healthcare, and agriculture.
+Funded by CNPq, FAPERJ, and SEBRAE/MCTI (Brazilian federal research agencies).
 
-Here are some ideas to get you started:
+## Stack
+SvelteKit · TypeScript · JavaScript · HTML/CSS · Bulma CSS · Docker · GitLab · Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## In Production
+🌐 [tieta.ai](https://tieta.ai) — institutional website built from scratch (SvelteKit + TypeScript + Docker)
+
+## R&D Projects
+- **Tieta Mantoan** — AI-powered student proficiency analysis · CNPq/RHAE
+- **Tieta Zilda** — Intelligent healthcare assistant with NLP · Conecta Startup Brasil
+- **NAIA** — Autonomous agricultural monitoring system with AI · Catalisa ICT/SEBRAE
+- **Tieta Maps** — Educational geospatial visualization · Rio Innovation Week 2022
+
+## Languages
+🇧🇷 Portuguese (Native) · 🇺🇸 English (C1) · 🇪🇸 Spanish (B2) · 🇩🇪 German (A1)
+
+## Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/pedro-henrique-rodrigues-norbim-392860306)
+[![Website](https://img.shields.io/badge/Website-tieta.ai-0A66C2?style=flat)](https://tieta.ai)
