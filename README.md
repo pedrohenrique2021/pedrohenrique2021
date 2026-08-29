@@ -17,7 +17,13 @@ SvelteKit · TypeScript · JavaScript · HTML/CSS · Bulma CSS · Docker · GitL
 - **Tieta Maps** — Educational geospatial visualization · Rio Innovation Week 2022
 
 ## Languages
-🇧🇷 Portuguese (Native) · 🇺🇸 English (C1) · 🇪🇸 Spanish (B2) · 🇩🇪 German (A1)
+🇧🇷 Portuguese (Native) · 🇺🇸 English (C1) · 🇪🇸 Spanish (C1) · 🇩🇪 German (A1)
+
+## Personal Projects
+🗺️ [escolas-brasil](https://github.com/pedrohenrique2021/escolas-brasil) — geospatial school dashboard (Svelte 5 + Leaflet + GeoJSON)
+📦 [dummydata](https://github.com/pedrohenrique2021/dummydata) — product listing with Svelte 5 + REST API
+
+## Connect
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/pedro-henrique-rodrigues-norbim-392860306)
