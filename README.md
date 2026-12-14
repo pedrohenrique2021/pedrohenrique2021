@@ -37,7 +37,7 @@ At Tieta.AI, an AI startup at the Unicamp Technology Park, I was one of the few 
 Solves Brazilian entrance-exam questions (Math and Physics) with a **local LLM** and turns the solution into an **explanatory video** with Manim.
 The model never writes rendering code: every answer is **checked with SymPy** and validated against JSON schemas before a video is made.
 
-`Python` `Ollama` `Manim` `SymPy` `JSON Schema` `Docker` `CI`
+`Python` `Ollama` `Manim` `SymPy` `JSON Schema` `Docker`
 
 130+ automated tests · CLI with 1-minute Docker demo · MIT
 
