@@ -93,8 +93,6 @@ Before that: developer at **Turma1** (2021 – 2022), an entrance-exam prep cour
 
 ## Tech stack
 
-**Daily**
-
 ![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -105,9 +103,6 @@ Before that: developer at **Turma1** (2021 – 2022), an entrance-exam prep cour
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Also worked with**
-
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -116,13 +111,11 @@ Before that: developer at **Turma1** (2021 – 2022), an entrance-exam prep cour
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
-**Currently learning:** React in depth · Python & pandas for data work · local LLM agents · D3.js
-
 ---
 
 ## Languages
 
-🇧🇷 Portuguese — native · 🇺🇸 English — C1 · 🇪🇸 Spanish — B2 · 🇩🇪 German — A1 · 🇷🇺 Russian — A1
+🇧🇷 Portuguese — native · 🇺🇸 English — C1 · 🇪🇸 Spanish — C1
 
 ---
 
